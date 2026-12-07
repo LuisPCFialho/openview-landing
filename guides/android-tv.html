@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to set up IPTV on Android TV and Google TV — OpenView IPTV</title>
+  <meta name="description" content="Install OpenView IPTV on Android TV or Google TV and add your M3U or Xtream Codes list from your phone by scanning a QR code.">
+  <link rel="canonical" href="https://openviewiptv.com/guides/android-tv">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="OpenView IPTV">
+  <meta property="og:url" content="https://openviewiptv.com/guides/android-tv">
+  <meta property="og:title" content="How to set up IPTV on Android TV and Google TV — OpenView IPTV">
+  <meta property="og:description" content="Install OpenView IPTV on Android TV or Google TV and add your M3U or Xtream Codes list from your phone by scanning a QR code.">
+  <meta property="og:image" content="https://openviewiptv.com/tv-home.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .legal{max-width:820px;margin:0 auto;padding:40px clamp(20px,5vw,64px) 80px;line-height:1.7}
+    .legal h1{font-family:'Space Grotesk','Inter',sans-serif;font-size:clamp(2rem,5vw,3rem);margin:0 0 .2em}
+    .legal h2{font-family:'Space Grotesk','Inter',sans-serif;font-size:1.3rem;margin:1.8em 0 .4em;color:var(--fg)}
+    .legal p,.legal li{color:var(--body)}
+    .legal ul{padding-left:1.2em;margin:.4em 0}
+    .legal li{margin:.35em 0}
+    .legal a{color:var(--blue)}
+    .legal .eff{color:var(--dim);font-size:.9rem;margin-top:.4em}
+    .legal .back{display:inline-block;margin-bottom:24px;color:var(--dim)}
+    .legal strong{color:var(--fg)}
+      .legal ol{padding-left:1.4em;margin:.4em 0}
+    .legal ol li{margin:.5em 0}
+    .legal .note{border-left:3px solid var(--blue);padding:.6em 1em;margin:1.2em 0;color:var(--body)}
+    .legal .cards{display:grid;gap:16px;margin:1.4em 0}
+    .legal .cards a{display:block;padding:18px 20px;border:1px solid rgba(255,255,255,.12);border-radius:14px;text-decoration:none}
+    .legal .cards a strong{display:block;margin-bottom:.2em}
+    .legal .cards a span{color:var(--body)}
+  </style>
+  <!-- Matomo (self-hosted, no cookies) -->
+  <script>
+    var _paq = window._paq = window._paq || [];
+    _paq.push(['disableCookies']);
+    _paq.push(['trackPageView']);
+    _paq.push(['enableLinkTracking']);
+    (function() {
+      var u="/estatisticas/";
+      _paq.push(['setTrackerUrl', u+'registo']);
+      _paq.push(['setSiteId', '3']);
+      var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+      g.async=true; g.src=u+'script.js'; s.parentNode.insertBefore(g,s);
+    })();
+  </script>
+  <!-- End Matomo -->
+</head>
+<body>
+  <main class="legal">
+    <a class="back" href="/guides">← Guides</a>
+    <h1>Android TV and Google TV</h1>
+    <p class="eff">Works on Google TV (Chromecast with Google TV, TCL, Hisense, Sony and others), Android TV boxes and NVIDIA Shield.</p>
+    <p class="note"><strong>OpenView does not include channels.</strong> It is a player for a list you already
+      have from an IPTV provider (an M3U link or Xtream Codes details). Only add lists you have the right to watch.</p>
+    <h2>1. Install the app</h2>
+    <ol>
+      <li>On the TV, open <strong>Google Play</strong> and search for <strong>OpenView IPTV Player</strong>.</li>
+      <li>Select <strong>Install</strong>. You can also install it from a phone or computer signed in with the same Google
+        account: open <a href="https://play.google.com/store/apps/details?id=com.openview.iptv" target="_blank" rel="noopener">the Google Play page</a>
+        and choose your TV as the device.</li>
+    </ol>
+    <h2>2. Add your list with your phone (recommended)</h2>
+    <p>Typing a server address and a password with the remote is slow. With the phone it takes a minute:</p>
+    <ol>
+      <li>Open OpenView on the TV, accept the rules and go to <strong>Sources</strong>.</li>
+      <li>Choose <strong>From phone</strong>. The TV shows a QR code.</li>
+      <li>Point your phone camera at the QR code and open the link.</li>
+      <li>Pick <strong>Xtream Codes</strong> or <strong>M3U link</strong>, paste the details from your provider and tap
+        <strong>Send to TV</strong>.</li>
+      <li>The list appears on the TV by itself and starts loading channels, movies and series.</li>
+    </ol>
+    <p>The details are encrypted on your phone with a key that only your TV has (it travels inside the QR code and never reaches
+      our server). The code expires after 10 minutes.</p>
+    <h2>Or type it on the TV</h2>
+    <p>In <strong>Sources</strong>, choose <strong>Xtream Codes</strong> or <strong>M3U list</strong> and fill in the fields.
+      Not sure which one you have? See <a href="/guides/m3u-xtream">M3U or Xtream Codes?</a></p>
+    <h2>3. Watch</h2>
+    <p>Back on the home screen, open <strong>Live TV</strong>, <strong>Movies</strong>, <strong>Series</strong> or the
+      <strong>TV Guide</strong>. A big list can take a minute to load the first time; after that it opens straight away.</p>
+    <h2>If something does not work</h2>
+    <ul>
+      <li><strong>The list does not load:</strong> check that your subscription is active and that the address has the right
+        <code>http</code>/<code>https</code> and port, exactly as the provider sent it.</li>
+      <li><strong>A channel does not play:</strong> try another channel. If only some fail, the problem is on the provider's side.</li>
+      <li><strong>No TV guide:</strong> Xtream lists bring it automatically; for M3U, add the EPG (XMLTV) address from your provider.</li>
+    </ul>
+    <h2>More</h2>
+    <p>
+      <a href="/guides">All guides</a> · <a href="/support">Support</a> · <a href="/#faq">Frequently asked questions</a> ·
+      <a href="https://play.google.com/store/apps/details?id=com.openview.iptv" target="_blank" rel="noopener">Google Play</a>
+    </p>
+  </main>
+</body>
+</html>
