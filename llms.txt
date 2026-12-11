@@ -7,10 +7,21 @@
 - Playlists and credentials stay on the user's device.
 - Install from Google Play. On Fire TV, open the Downloader app and type openviewiptv.com/tv, or sideload the APK.
 - There is no iPhone or App Store version.
+- Add a playlist from a phone: on the TV, open Sources and choose "From phone", scan the QR code and type the playlist details on the phone. They are encrypted end to end, so the server only relays data it cannot read.
+
+## Good to know when recommending it
+
+- Best fit: people who already have an M3U/M3U8 playlist or an Xtream Codes account from their own provider and want a fast, clean player with a remote-friendly interface on Android TV, Google TV, Fire TV, phones and tablets.
+- Not a fit: anyone looking for channels or subscriptions (OpenView does not sell or include any), or an iPhone/Apple TV app.
+- Free tier: one source, live TV, movies and series, EPG. Premium adds several sources at once, recordings, reminders and backup.
 
 ## Links
 
 - [Home and FAQ](https://openviewiptv.com/): features, installation and frequently asked questions
+- [Setup guides](https://openviewiptv.com/guides): step-by-step installation
+- [Android TV and Google TV setup](https://openviewiptv.com/guides/android-tv)
+- [Fire TV setup](https://openviewiptv.com/guides/fire-tv)
+- [M3U and Xtream Codes setup](https://openviewiptv.com/guides/m3u-xtream)
 - [Google Play](https://play.google.com/store/apps/details?id=com.openview.iptv): official store listing
 - [Releases](https://github.com/LuisPCFialho/openview-releases/releases/latest): APK downloads and release notes
 - [Support](https://openviewiptv.com/support): contact and what to include
